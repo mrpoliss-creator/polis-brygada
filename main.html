@@ -12,6 +12,10 @@
 <link rel="manifest" href="main.webmanifest">
 <style>html,body{margin:0;height:100%;background:#0f5132;color:#fff;font:18px system-ui,sans-serif;display:flex;align-items:center;justify-content:center;text-align:center}a{color:#f4c430}</style>
 </head><body>
-<div><p>Відкриваю POLIS MAIN…</p><p><a id="go" href="https://claude.ai/artifact/SbWQ4bdTq9JnzY1anfVgb4">Відкрити програму</a></p></div>
-<script>setTimeout(function(){location.replace(document.getElementById('go').href)},300)</script>
+<div><p style="font-size:26px;font-weight:700">POLIS MAIN</p><p id="msg">Відкриваю…</p><p><a id="go" href="https://claude.ai/artifact/SbWQ4bdTq9JnzY1anfVgb4">Відкрити програму</a></p></div>
+<script>
+var sa=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone;
+if(sa){location.replace(document.getElementById('go').href)}
+else{document.getElementById('msg').innerHTML='Щоб поставити іконку: ⋮ (меню Chrome) → <b>Додати на головний екран</b> або <b>Встановити додаток</b>.'}
+</script>
 </body></html>
